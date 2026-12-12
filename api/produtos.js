@@ -16,6 +16,12 @@ const produtos = [
     title: 'Sapato do Drip',
     price: 199.9,
     image: 'https://i.scdn.co/image/ab67616d0000b2732f0cfc277eda5749b4c85e3f'
+  },
+    {
+    id: 4,
+    title: 'Busca Brisa 1L',
+    price: 40.0,
+    image: 'https://cdn.dooca.store/141579/products/busca-brisa-uawv3.jpg?v=1783620160&webp=0'
   }
 ];
 
